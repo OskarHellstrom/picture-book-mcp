@@ -1,0 +1,18 @@
+{
+  "name": "ataleforyou",
+  "owner": {
+    "name": "A Tale for You",
+    "email": "support@ataleforyou.com"
+  },
+  "metadata": {
+    "description": "Children's picture books, planned or made in the chat and printed as hardbacks"
+  },
+  "plugins": [
+    {
+      "name": "picture-book-maker",
+      "source": "./",
+      "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
+      "category": "creative"
+    }
+  ]
+}

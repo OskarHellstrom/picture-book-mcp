@@ -1,0 +1,20 @@
+{
+  "name": "picture-book-maker",
+  "version": "1.0.0",
+  "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
+  "author": {
+    "name": "A Tale for You",
+    "email": "support@ataleforyou.com",
+    "url": "https://www.ataleforyou.com"
+  },
+  "homepage": "https://www.ataleforyou.com/us/print-your-own-book",
+  "repository": "https://github.com/OskarHellstrom/picture-book-mcp",
+  "license": "MIT",
+  "keywords": ["picture-book", "childrens-books", "book-printing", "storytelling", "gifts", "mcp"],
+  "mcpServers": {
+    "picture-book": {
+      "type": "http",
+      "url": "https://www.ataleforyou.com/mcp/print"
+    }
+  }
+}
