@@ -3,15 +3,13 @@
   "name": "com.ataleforyou/picture-books",
   "title": "A Tale for You: picture books",
   "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
-  "version": "2.0.0",
-  "websiteUrl": "https://www.ataleforyou.com/us/print-your-own-book",
+  "version": "2.0.1",
+  "websiteUrl": "https://www.ataleforyou.com/print-your-own-book",
   "icons": [
     {
       "src": "https://files.ataleforyou.com/site/img/icon-192.png",
       "mimeType": "image/png",
-      "sizes": [
-        "192x192"
-      ]
+      "sizes": ["192x192"]
     }
   ],
   "remotes": [

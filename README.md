@@ -82,13 +82,13 @@ gemini extensions install https://github.com/OskarHellstrom/picture-book-mcp
 
 ## Questions
 
-**Can every assistant hand over its pictures?** No. A picture or PDF has to have an https address the assistant can pass on. Where it has none, the assistant gives you the [upload page](https://www.ataleforyou.com/us/print) instead, and you add the files there.
+**Can every assistant hand over its pictures?** No. A picture or PDF has to have an https address the assistant can pass on. Where it has none, the assistant gives you the [upload page](https://www.ataleforyou.com/print-your-own-book) instead, and you add the files there.
 
 **What are the limits?** Ten to 24 spreads. Pictures are JPEG, PNG or WebP, 512 to 4096 pixels a side, best in portrait and 1024 x 1536 or larger. The words are printed on the facing page, so leave them out of the pictures. A PDF's first page is the cover, and the 10 to 48 pages after it are printed as they are.
 
 **Where do you deliver?** Most of Europe, the United States, Canada, Mexico, Australia, New Zealand, Japan, Hong Kong and the United Arab Emirates. `get_print_price` answers for your country.
 
-**What happens to what I send?** It is used to show and print your book. A book that is not ordered is deleted after 30 days. See the [privacy policy](https://www.ataleforyou.com/us/privacy-policy).
+**What happens to what I send?** It is used to show and print your book. A book that is not ordered is deleted after 30 days. See the [privacy policy](https://www.ataleforyou.com/privacy-policy).
 
 **Whose pictures may I send?** Only ones you made or may use.
 
@@ -106,7 +106,7 @@ Only what an assistant needs to find and use the server: the plugin manifests, t
 
 ## Help
 
-Questions and problems: open an issue here, or write to support@ataleforyou.com. [Terms](https://www.ataleforyou.com/us/terms) · [Privacy](https://www.ataleforyou.com/us/privacy-policy)
+Questions and problems: open an issue here, or write to support@ataleforyou.com. [Terms](https://www.ataleforyou.com/terms) · [Privacy](https://www.ataleforyou.com/privacy-policy)
 
 The files in this repository are under the MIT licence. The name, the logo and the pictures from the book are not.
 
