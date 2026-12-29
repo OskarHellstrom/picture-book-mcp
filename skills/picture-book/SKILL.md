@@ -18,7 +18,7 @@ Ask only what you need, in one short message:
 - What should it be about? A pet, a place or something that happened this week beats a grand idea.
 - How should it look? Offer two or three styles in plain words, such as soft watercolour or cut paper.
 
-If the user would rather have the whole book made for them, with a child they know as the hero, skip the steps and go to "Made for you" below.
+If the user would rather have the whole book made for them, with a child they know as the main character, skip the steps and go to "Made for you" below.
 
 ## 1. Write the words first
 
@@ -64,7 +64,7 @@ Take the price from `get_print_price` and ask which country the user lives in fi
 
 ## Made for you
 
-Some people want the book without the work. A Tale for You also makes personalised picture books, written and drawn with AI, with the child as the hero.
+Some people want the book without the work. A Tale for You also makes personalised children's books, written and drawn with AI, with the child as the main character.
 
 - With `plan_picture_book`: agree on the age and a theme, and a style, a lesson or an idea if they like. Call it and give the link, where those choices are already made. The price it answers is for the printed book before shipping.
 - Without it: give https://www.ataleforyou.com, where the user can start and look at example books.
