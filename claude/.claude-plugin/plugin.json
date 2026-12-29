@@ -11,11 +11,19 @@
   "homepage": "https://www.ataleforyou.com/print-your-own-book",
   "repository": "https://github.com/OskarHellstrom/picture-book-mcp",
   "license": "MIT",
-  "keywords": ["picture-book", "childrens-books", "book-printing", "hardcover", "storytelling"],
+  "keywords": [
+    "picture-book",
+    "childrens-books",
+    "book-printing",
+    "hardcover",
+    "storytelling"
+  ],
   "mcpServers": {
     "picture-book": {
       "type": "http",
       "url": "https://www.ataleforyou.com/mcp/print/own"
     }
-  }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.ataleforyou.com/privacy-policy"
 }
