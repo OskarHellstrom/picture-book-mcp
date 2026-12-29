@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.ataleforyou/picture-books",
   "title": "A Tale for You: picture books",
-  "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
-  "version": "2.0.1",
+  "description": "Print a picture book made with ChatGPT, Claude or Gemini as a hardcover, from one copy, or plan one.",
+  "version": "2.0.2",
   "websiteUrl": "https://www.ataleforyou.com/print-your-own-book",
   "icons": [
     {

@@ -14,7 +14,7 @@ A free skill and an MCP server for making a children's picture book in Claude, C
 ## Add the skill
 
 ```bash
-npx skills add OskarHellstrom/picture-book-mcp --skill picture-book
+npx skills add ataleforyou/picture-book-mcp --skill picture-book
 ```
 
 That works in Claude Code, Codex, Cursor and other assistants that read skills. You can also copy [`skills/picture-book/SKILL.md`](skills/picture-book/SKILL.md) yourself: it is one page of plain text.
@@ -55,7 +55,7 @@ claude mcp add --transport http picture-book https://www.ataleforyou.com/mcp/pri
 or as a plugin, with the skill that tells the assistant how to make a good book:
 
 ```bash
-claude plugin marketplace add OskarHellstrom/picture-book-mcp
+claude plugin marketplace add ataleforyou/picture-book-mcp
 claude plugin install picture-book-maker@ataleforyou
 ```
 
@@ -68,7 +68,7 @@ codex mcp add picture-book --url https://www.ataleforyou.com/mcp/print
 **Gemini CLI**
 
 ```bash
-gemini extensions install https://github.com/OskarHellstrom/picture-book-mcp
+gemini extensions install https://github.com/ataleforyou/picture-book-mcp
 ```
 
 **Cursor and other clients**

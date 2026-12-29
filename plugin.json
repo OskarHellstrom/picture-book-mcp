@@ -4,11 +4,11 @@
   "version": "1.1.0",
   "description": "Make a children's picture book with your assistant, from idea to finished pages, and have it printed as an A4 hardback.",
   "author": {
-    "name": "Hellström Group AB",
+    "name": "A Tale for You",
     "url": "https://www.ataleforyou.com"
   },
   "homepage": "https://www.ataleforyou.com/print-your-own-book",
-  "repository": "https://github.com/OskarHellstrom/picture-book-mcp",
+  "repository": "https://github.com/ataleforyou/picture-book-mcp",
   "license": "MIT",
   "keywords": ["picture book", "children's book", "print", "hardcover", "gift", "storybook"]
 }

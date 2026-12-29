@@ -8,7 +8,7 @@
     "url": "https://www.ataleforyou.com"
   },
   "homepage": "https://www.ataleforyou.com/print-your-own-book",
-  "repository": "https://github.com/OskarHellstrom/picture-book-mcp",
+  "repository": "https://github.com/ataleforyou/picture-book-mcp",
   "license": "MIT",
   "keywords": ["picture-book", "childrens-books", "book-printing", "storytelling", "gifts", "mcp"],
   "mcpServers": {
