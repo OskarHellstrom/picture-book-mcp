@@ -25,5 +25,8 @@
     }
   },
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.ataleforyou.com/privacy-policy"
+  "privacyPolicyUrl": "https://www.ataleforyou.com/privacy-policy",
+  "supportUrl": "https://www.ataleforyou.com/help",
+  "documentationUrl": "https://github.com/ataleforyou/picture-book-mcp#readme",
+  "termsOfServiceUrl": "https://www.ataleforyou.com/terms"
 }
