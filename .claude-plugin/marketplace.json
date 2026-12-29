@@ -11,7 +11,7 @@
     {
       "name": "picture-book-maker",
       "source": "./",
-      "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
+      "description": "Make a children's picture book with your assistant, from idea to finished pages, and have it printed as an A4 hardback.",
       "category": "creative"
     }
   ]

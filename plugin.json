@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "picture-book-maker",
-  "version": "1.0.0",
-  "description": "Plan or make a children's picture book in the chat and have it printed as an A4 hardback.",
+  "version": "1.1.0",
+  "description": "Make a children's picture book with your assistant, from idea to finished pages, and have it printed as an A4 hardback.",
   "author": {
     "name": "Hellström Group AB",
     "url": "https://www.ataleforyou.com"

@@ -1,8 +1,8 @@
 <img src="assets/logo.png" alt="A Tale for You" width="96" height="96">
 
-# Picture books in the chat, printed as a hardback
+# Make a picture book with your AI assistant, and print it
 
-An MCP server that lets an AI assistant plan or make a children's picture book with you and have it printed as an A4 hardback. It is run by [A Tale for You](https://www.ataleforyou.com), a small Swedish publisher of picture books made to order.
+A free skill and an MCP server for making a children's picture book in Claude, ChatGPT, Gemini and other assistants. The skill takes you from an idea to finished pages with the assistant you already have. The server puts the pages together and shows you the book, which you can have printed as an A4 hardback. Both are by [A Tale for You](https://www.ataleforyou.com), a small Swedish publisher of picture books made to order.
 
 - **Address:** `https://www.ataleforyou.com/mcp/print` (streamable HTTP)
 - **Login:** none. No key, no account, nothing to install.
@@ -10,6 +10,16 @@ An MCP server that lets an AI assistant plan or make a children's picture book w
 - **Registry name:** `com.ataleforyou/picture-books` in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.ataleforyou)
 
 ![The cover and a spread of Leo in Space, a picture book from A Tale for You](assets/leo-in-space.jpg)
+
+## Add the skill
+
+```bash
+npx skills add OskarHellstrom/picture-book-mcp --skill picture-book
+```
+
+That works in Claude Code, Codex, Cursor and other assistants that read skills. You can also copy [`skills/picture-book/SKILL.md`](skills/picture-book/SKILL.md) yourself: it is one page of plain text.
+
+It helps you write the words, keep the characters alike, make the pictures or the prompts for them, and look the book through. The files are yours, to keep or to print wherever you like. Printing with us is one choice at the end.
 
 ## Two ways to make a book
 
@@ -94,7 +104,7 @@ gemini extensions install https://github.com/OskarHellstrom/picture-book-mcp
 
 ## What is in this repository
 
-Only what an assistant needs to find and use the server: the plugin manifests, the skill and the registry entry. The server is hosted, and its code is not here.
+Only what an assistant needs: the skill, the plugin manifests and the registry entry. The server is hosted, and its code is not here.
 
 | File | For |
 |:--|:--|
@@ -102,7 +112,8 @@ Only what an assistant needs to find and use the server: the plugin manifests, t
 | `.claude-plugin/` | Claude Code |
 | `gemini-extension.json` | Gemini CLI |
 | `server.json` | The MCP registry |
-| `skills/picture-book/SKILL.md` | How to make a good picture book with the tools |
+| `skills/picture-book/SKILL.md` | The skill: a picture book from idea to finished pages |
+| `claude/` | The plugin for Claude's directory, for printing a book you already have pictures for |
 
 ## Help
 

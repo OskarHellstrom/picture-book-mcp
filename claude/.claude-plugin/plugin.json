@@ -1,0 +1,21 @@
+{
+  "name": "a-tale-for-you-print",
+  "displayName": "A Tale for You: print a picture book",
+  "version": "1.0.0",
+  "description": "Get a children's picture book ready for print, page by page, and have it made as an A4 hardback.",
+  "author": {
+    "name": "A Tale for You",
+    "email": "support@ataleforyou.com",
+    "url": "https://www.ataleforyou.com"
+  },
+  "homepage": "https://www.ataleforyou.com/print-your-own-book",
+  "repository": "https://github.com/OskarHellstrom/picture-book-mcp",
+  "license": "MIT",
+  "keywords": ["picture-book", "childrens-books", "book-printing", "hardcover", "storytelling"],
+  "mcpServers": {
+    "picture-book": {
+      "type": "http",
+      "url": "https://www.ataleforyou.com/mcp/print/own"
+    }
+  }
+}
