@@ -1,6 +1,6 @@
 ---
 name: picture-book
-description: Make a children's picture book with the user, from the first idea to finished pages, and have it printed as an A4 hardback if they want. Use when the user wants to write, illustrate or print a picture book, or wants a personalised story for a child.
+description: Make a children's picture book, or a personalized book for a child, from the first idea to a printed A4 hardback. Use when the user wants to write, illustrate or print a picture book, or wants a personalised story for a child.
 metadata:
   openclaw:
     homepage: https://www.ataleforyou.com/print-your-own-book
